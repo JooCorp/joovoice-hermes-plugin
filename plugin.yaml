@@ -1,0 +1,15 @@
+name: joovoice
+version: "0.1.0"
+description: Guide Hermes through JooVoice setup, outbound phone calls and call results over MCP.
+author: JooVoice
+homepage: https://joovoice.com
+license: MIT
+requires_hermes: ">=0.23.1"
+provides_tools: []
+provides_hooks:
+  - pre_llm_call
+requires_env: []
+tags:
+  - voice
+  - phone-calls
+  - mcp

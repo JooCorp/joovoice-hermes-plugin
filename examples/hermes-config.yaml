@@ -1,0 +1,7 @@
+# Merge this entry using Hermes's connection settings; preserve existing entries.
+# The guidance plugin never writes this configuration or handles OAuth tokens.
+mcp_servers:
+  joovoice:
+    url: https://app.joovoice.com/mcp
+    auth: oauth
+    trust: untrusted
