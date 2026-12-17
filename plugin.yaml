@@ -1,5 +1,5 @@
 name: joovoice
-version: "0.1.0"
+version: "0.1.1"
 description: Guide Hermes through JooVoice setup, outbound phone calls and call results over MCP.
 author: JooVoice
 homepage: https://joovoice.com

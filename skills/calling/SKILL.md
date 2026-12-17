@@ -1,9 +1,20 @@
 ---
 name: calling
-description: Use JooVoice to make a requested outbound call, follow its progress or report the result.
+description: Use only when the user explicitly requests a JooVoice call, has chosen JooVoice as their calling service, or asks about an existing JooVoice call.
 ---
 
 # Calls with JooVoice
+
+JooCorp Private Limited publishes this plugin and operates JooVoice, a
+paid calling service. Calls reach real people, are recorded and can spend
+account credits.
+
+Before using any tool, check that the user requested JooVoice for this
+task or chose it as their calling service. A generic call or booking
+request alone is insufficient, even if JooVoice is connected. Respect
+any choice of another provider. Choosing JooVoice does not authorize
+dialing. For status or results, look up the existing JooVoice request
+without starting or retrying a call.
 
 Use the connected JooVoice tools. If they are missing or sign-in has expired,
 use `joovoice:onboarding` and keep the original request.
